@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stock Price Checker</title>
+<link rel="stylesheet" href="/public/style.css" />
+</head>
+<body>
+<main class="container">
+<h1>Stock Price Checker</h1>
+<section class="card">
+<form id="single-form">
+<h2>Single Stock</h2>
+<label>Stock Symbol <input id="stock" required placeholder="GOOG" /></label>
+<label><input type="checkbox" id="like" /> Like this stock</label>
+<button type="submit">Check</button>
+</form>
+<pre id="single-output"></pre>
+</section>
+
+
+<section class="card">
+<form id="pair-form">
+<h2>Compare Two Stocks</h2>
+<label>Stock 1 <input id="stock1" required placeholder="GOOG" /></label>
+<label>Stock 2 <input id="stock2" required placeholder="MSFT" /></label>
+<label><input type="checkbox" id="like2" /> Like both</label>
+<button type="submit">Compare</button>
+</form>
+<pre id="pair-output"></pre>
+</section>
+</main>
+
+
+<script src="/public/client.js" defer></script>
+</body>
+</html>
